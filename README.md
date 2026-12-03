@@ -11,4 +11,4 @@ VehicleTheft adds NPC reactions when the player targets or attempts to steal a v
 # Credits
 Satrio (Plugin Addaptation), Yuna (An Original Creator)
 
-# [VehicleTheft Plugin Download](<https://safefileku.com/download/SokU4cRknigJ6Xc2>) 
+# [VehicleTheft Plugin](<https://safefileku.com/download/SokU4cRknigJ6Xc2>) 
