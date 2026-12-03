@@ -23,7 +23,7 @@
 static constexpr int kWeaponFireInstantHit = 1;
 static constexpr uint32_t kFightIdlePeriod = 10000;
 
-// CTaskComplexKillPedOnFoot is not available in the PSDK headers.
+// CTaskComplexKillPedOnFoot is not available in the PSDK headers, so i opened a libGTASA.so yesterday
 DECL_CLASS_BASED(CTaskComplexKillPedOnFoot, CTaskComplex)
     DECL_VIRTUALCALL_CONST_HEAD(CTaskComplexKillPedOnFoot, Clone, _ZTV25CTaskComplexKillPedOnFoot, 2, CTask*)
     DECL_VIRTUALCALL_TAIL()
